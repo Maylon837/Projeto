@@ -42,6 +42,7 @@ ${busca}
 
         <nav class="cabecalho-nav" id="cabecalho-nav">
             <a href="index.html" class="nav-link">Home</a>
+            <a href="quiz.html" class="nav-link">Quiz</a>
             <a href="sobre.html" class="nav-link">Sobre Nós</a>
             <a href="faleconosco.html" class="nav-link">Fale Conosco</a>
         </nav>
@@ -64,6 +65,7 @@ function htmlRodape() {
             <span>🌿 &copy; 2026 CM.ESG — Todos os direitos reservados<br><small style="color:#cfe6d4;font-size:0.85rem;">Trabalho desenvolvido por <strong style="color:#fff;">Camila Libório</strong> e <strong style="color:#fff;">Maylon Gabriel</strong><br>ADS - Análise e Desenvolvimento de Sistemas / 4º semestre</small></span>
             <nav class="rodape-nav">
                 <a href="index.html">Home</a>
+                <a href="quiz.html">Quiz</a>
                 <a href="sobre.html">Sobre Nós</a>
                 <a href="faleconosco.html">Fale Conosco</a>
             </nav>

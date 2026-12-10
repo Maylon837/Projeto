@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz ESG — CM.ESG</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/cabecalho.css">
+    <link rel="stylesheet" href="css/quiz.css">
+</head>
+
+<body>
+
+    <script>var CONFIG_CABECALHO = {};</script>
+    <div id="cabecalho-container"></div>
+
+    <main class="quiz-main">
+
+        <!-- ===== TELA INICIAL ===== -->
+        <section id="quiz-inicio" class="quiz-card quiz-intro">
+            <div class="quiz-intro-topo">
+                <span class="quiz-intro-emoji" aria-hidden="true">🌍</span>
+                <h1>Quiz ESG</h1>
+                <p>Será que você leu tudo no site? Teste o que aprendeu sobre Ambiental, Social e Governança.</p>
+            </div>
+            <div class="quiz-intro-corpo">
+                <ul class="quiz-chips">
+                    <li><strong id="total-perguntas">14</strong> perguntas</li>
+                    <li><strong>4</strong> alternativas</li>
+                    <li><strong>🔥</strong> bônus de sequência</li>
+                    <li><strong>🏆</strong> ranking final</li>
+                </ul>
+                <p class="quiz-regra">Cada acerto vale 100 pontos. Acertando perguntas seguidas, você ganha bônus!
+                    Depois de responder, você vê a explicação e onde reler o assunto no site.</p>
+                <p id="quiz-recorde" class="quiz-recorde" hidden></p>
+                <button type="button" id="btn-comecar" class="quiz-btn quiz-btn-principal">Começar o quiz</button>
+            </div>
+        </section>
+
+        <!-- ===== PERGUNTAS ===== -->
+        <section id="quiz-jogo" class="quiz-card" hidden>
+            <div class="quiz-topo">
+                <div class="quiz-linha-info">
+                    <span id="quiz-contador" class="quiz-contador">Pergunta 1 de 14</span>
+                    <span class="quiz-placar">
+                        <span id="quiz-sequencia" class="quiz-sequencia" hidden>🔥 <b id="quiz-seq-num">2</b></span>
+                        <span class="quiz-pontos">⭐ <b id="quiz-pontos">0</b></span>
+                    </span>
+                </div>
+                <div class="quiz-barra" role="progressbar" aria-label="Progresso do quiz" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="quiz-barra-trilho">
+                    <div class="quiz-barra-preenchida" id="quiz-barra"></div>
+                </div>
+            </div>
+
+            <div class="quiz-corpo">
+                <span id="quiz-tema" class="quiz-tema">Geral</span>
+                <h2 id="quiz-pergunta" class="quiz-pergunta"></h2>
+                <div id="quiz-opcoes" class="quiz-opcoes" role="group" aria-label="Alternativas"></div>
+
+                <div id="quiz-feedback" class="quiz-feedback" hidden aria-live="polite">
+                    <strong id="quiz-feedback-titulo"></strong>
+                    <p id="quiz-feedback-texto"></p>
+                    <a id="quiz-feedback-link" class="quiz-link-secao" href="index.html">Reler no site →</a>
+                </div>
+
+                <div class="quiz-rodape-acao">
+                    <span class="quiz-dica-teclado">Dica: use as teclas 1 a 4 e Enter</span>
+                    <button type="button" id="btn-proxima" class="quiz-btn quiz-btn-principal" hidden>Próxima pergunta</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== RESULTADO ===== -->
+        <section id="quiz-fim" class="quiz-card quiz-fim" hidden>
+            <div class="quiz-fim-topo">
+                <span id="fim-emoji" class="quiz-intro-emoji" aria-hidden="true">🏆</span>
+                <h2 id="fim-titulo">Mestre ESG</h2>
+                <p id="fim-mensagem"></p>
+            </div>
+            <div class="quiz-fim-corpo">
+                <div class="quiz-resumo">
+                    <div class="quiz-anel" id="fim-anel"><span id="fim-percentual">0%</span></div>
+                    <ul class="quiz-resumo-lista">
+                        <li>✅ Acertos: <strong id="fim-acertos">0</strong> de <strong id="fim-total">14</strong></li>
+                        <li>⭐ Pontos: <strong id="fim-pontos">0</strong></li>
+                        <li>🔥 Maior sequência: <strong id="fim-seq">0</strong></li>
+                        <li id="fim-recorde-item">🏅 Recorde: <strong id="fim-recorde">0</strong></li>
+                    </ul>
+                </div>
+
+                <div id="fim-revisao" class="quiz-revisao" hidden>
+                    <h3>Vale reler estes assuntos</h3>
+                    <ul id="fim-revisao-lista"></ul>
+                </div>
+
+                <div class="quiz-acoes-fim">
+                    <button type="button" id="btn-reiniciar" class="quiz-btn quiz-btn-principal">Jogar de novo</button>
+                    <a href="index.html" class="quiz-btn quiz-btn-secundario">Voltar ao site</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <canvas id="quiz-confete" class="quiz-confete" aria-hidden="true"></canvas>
+
+    <div id="rodape-container"></div>
+
+    <script src="js/layout.js"></script>
+    <script src="js/quiz.js"></script>
+</body>
+
+</html>

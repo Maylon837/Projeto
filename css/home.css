@@ -277,3 +277,23 @@ main p.p-unico {
     .cartoes { grid-template-columns: 1fr; }
     .imagem-destaque { max-height: 220px; border-radius: 14px; }
 }
+
+/* ---------- Chamada para o Quiz ---------- */
+.cta-quiz {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 28px 0 8px;
+    padding: 20px 24px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #fff;
+    background: linear-gradient(135deg, var(--verde-escuro), var(--verde-medio));
+    box-shadow: var(--sombra-forte);
+    transition: transform var(--transicao), box-shadow var(--transicao);
+}
+.cta-quiz:hover { transform: translateY(-3px); box-shadow: 0 16px 34px rgba(31, 77, 58, 0.28); }
+.cta-quiz-emoji { font-size: 2.2rem; }
+.cta-quiz-texto { display: flex; flex-direction: column; gap: 4px; flex: 1; font-size: 0.95rem; color: #e3f1e7; }
+.cta-quiz-texto strong { font-family: var(--fonte-titulo); font-size: 1.2rem; color: #fff; }
+.cta-quiz-seta { font-size: 1.6rem; font-weight: 700; }
